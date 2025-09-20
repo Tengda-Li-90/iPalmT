@@ -1,0 +1,2 @@
+sequence_ID	prediction	score
+sp|A0A0D2Y5A7|ODP2_FUSO4	False	0.0008
