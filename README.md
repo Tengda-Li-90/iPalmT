@@ -1,4 +1,6 @@
-# iPalmT (Intelligent Palmitoyl-Transferase Prediction Tool) is a deep learning–based computational framework designed to identify and characterize protein palmitoyl-transferases (PATs) from raw amino acid sequences. Unlike traditional machine-learning methods that rely heavily on handcrafted features, iPalmT automatically extracts hierarchical sequence representations through convolutional neural network (CNN) architectures augmented with squeeze-and-excitation blocks, residual connections, and multi-branch convolutional layers.
+# iPalmT (Intelligent Palmitoyl-Transferase Prediction Tool) 
+
+iPalmT is a deep learning–based computational framework designed to identify and characterize protein palmitoyl-transferases (PATs) from raw amino acid sequences. Unlike traditional machine-learning methods that rely heavily on handcrafted features, iPalmT automatically extracts hierarchical sequence representations through convolutional neural network (CNN) architectures augmented with squeeze-and-excitation blocks, residual connections, and multi-branch convolutional layers.
 
 The tool provides:
 
